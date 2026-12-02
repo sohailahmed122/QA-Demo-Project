@@ -1,0 +1,119 @@
+<script>
+
+
+
+rolln0=prompt("Enter the roll ");
+Name=prompt("Enter the Name")
+urdu=parseInt(prompt("Enter the urdu marks"))
+
+if(urdu<0 || urdu>100)
+{
+
+    alert("Enter valid marks")
+
+
+}
+english=parseInt(prompt("Enter english marks"))
+
+if(english<0 || english>100)
+{
+
+    alert("Enter valid marks")
+
+
+}
+maths=parseInt(prompt("Enter the maths markrs"))
+
+if(maths<0 || maths>100)
+{
+
+    alert("Enter valid marks")
+
+
+}
+
+
+
+
+
+object_one={
+
+    umarks:urdu,
+    emarks:english,
+    mmarks:maths,
+}
+
+
+
+
+
+
+
+obtainmarks=(object_one.umarks+object_one.emarks+object_one.mmarks);
+totalmarks=100;
+
+percentage=(obtainmarks/totalmarks)*100;
+
+
+if(urdu<=40)
+{
+
+console.log("Failed")
+
+}
+
+else if(english<=40)
+{
+
+    console.log("Failed")
+
+
+}
+
+else if(maths<=40)
+{
+
+console.log("Failed")
+
+}
+
+
+else if(percentage>=80){
+
+
+    console.log("A Grade")
+
+}
+else if (percentage>=70)
+{
+
+    console.log("B Grade")
+
+}
+
+else if (percentage>=60)
+{
+
+    console.log("C Grade")
+
+}
+
+else{
+
+    console.log("Failed")
+
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
